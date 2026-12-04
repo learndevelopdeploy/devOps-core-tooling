@@ -1,0 +1,23 @@
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
