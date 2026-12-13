@@ -1,2 +1,2 @@
-
-# Python project dependencies
+pytest
+flake8
