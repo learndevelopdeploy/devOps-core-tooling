@@ -8,6 +8,7 @@ on:
   push:
     branches:
       - main
+      - feature/user-dashboard
 
   # Run CI whenever a Pull Request targets main
   pull_request:
