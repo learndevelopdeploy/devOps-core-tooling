@@ -360,6 +360,3 @@ For version history, new features, bug fixes, and breaking changes, refer to [CH
 ## Author and Maintainers
 
 **Maintainer:** Repository Maintainers
-
-For questions, issues, or suggestions, please open a GitHub Issue or submit a Pull Request.
-
